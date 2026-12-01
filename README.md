@@ -8,6 +8,7 @@ I'm a seasoned engineer with **15+ years of experience** in system optimization 
 
 - **[qmx: Query Memory indeX](https://github.com/the-dsvolk/qmx-public)** - Local, private semantic search and memory over code, docs and Claude Code chats, served to agents over MCP. Uses Nemotron embeddings, Qwen reranker/judge models and sqlite-vec, all running on hardware I own (DGX Spark)
 - **[nvgx-profiling](https://github.com/the-dsvolk/nvgx-profiling)** - GPU profiling experiments with NVIDIA's Nsight Perf SDK for AI on a DGX Spark (GB10): vLLM/PyTorch traces in Perfetto, overhead measurements, and a design for fleet-wide continuous GPU profiling
+- **[ai-perf](https://github.com/the-dsvolk/ai-perf)** - AI/ML performance study ([browse the site](https://the-dsvolk.github.io/ai-perf/)): notes, diagrams and benchmarks covering GPU architecture, CUDA, PyTorch, profiling, AI infrastructure and model optimization, including hands-on LLM serving benchmarks on a DGX Spark
 - **[Text-to-Video Generation](https://github.com/the-dsvolk/text-to-video)** - An ML pipeline that transforms text descriptions into video content using K8s and [Mochi-1](https://github.com/genmoai/mochi)
 - **[Xbench Performance Framework](https://github.com/mariadb-corporation/xbench-community)** - A robust stress testing framework I created during my time at MariaDB
 
