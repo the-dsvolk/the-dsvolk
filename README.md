@@ -6,6 +6,7 @@ I'm a seasoned engineer with **15+ years of experience** in system optimization 
 
 ## Notable Projects 🚀
 
+- **[PaliGemma 2 on Cloud TPU](https://github.com/the-dsvolk/paligemma2-tpu-mig)** - Migrating an open-source PaliGemma 2 fine-tuning script from NVIDIA GPUs to Google Cloud TPU v7x (Ironwood) with TorchTPU ([browse the site](https://the-dsvolk.github.io/paligemma2-tpu-mig/)): a TPU v7x vs GB200 hardware comparison and a before/after walkthrough of every code change, with MFU measured on a matched formula
 - **[qmx: Query Memory indeX](https://github.com/the-dsvolk/qmx-public)** - Local, private semantic search and memory over code, docs and Claude Code chats, served to agents over MCP. Uses Nemotron embeddings, Qwen reranker/judge models and sqlite-vec, all running on hardware I own (DGX Spark)
 - **[nvgx-profiling](https://github.com/the-dsvolk/nvgx-profiling)** - GPU profiling experiments ([browse the site](https://the-dsvolk.github.io/nvgx-profiling/)) with NVIDIA's Nsight Perf SDK for AI on a DGX Spark (GB10): vLLM/PyTorch traces in Perfetto, overhead measurements, and a design for fleet-wide continuous GPU profiling
 - **[ai-perf](https://github.com/the-dsvolk/ai-perf)** - AI/ML performance study ([browse the site](https://the-dsvolk.github.io/ai-perf/)): notes, diagrams and benchmarks covering GPU architecture, CUDA, PyTorch, profiling, AI infrastructure and model optimization, including hands-on LLM serving benchmarks on a DGX Spark
